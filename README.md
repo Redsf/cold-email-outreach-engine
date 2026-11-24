@@ -10,6 +10,8 @@ A full cold-outreach sequencer that reads leads from Google Sheets, writes a per
 
 Built for a small sales or agency team running one-person cold email campaigns who want personalized, on-brand outreach without manually tracking replies in a CRM.
 
+![The workflow in n8n: leads read from Google Sheets one at a time, an AI-personalized first email sent with Gmail, a wait and reply check, then either a 'replied' status update or an AI-written follow-up email, plus an error trigger that posts a Slack alert](docs/images/canvas.png)
+
 ## Production results
 
 From the production deployment of this architecture (B2B SaaS, outbound sales):
