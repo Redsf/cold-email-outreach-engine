@@ -179,3 +179,7 @@ flowchart TD
     N20 -->|false| N18
 ```
 <!-- ARCHITECTURE:END -->
+
+---
+
+⭐ If this saved you time, star the repo and follow [@Redsf](https://github.com/Redsf) for new n8n and AI automation tools.
