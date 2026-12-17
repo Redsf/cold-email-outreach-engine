@@ -3,26 +3,12 @@
 [![validate](https://github.com/Redsf/cold-email-outreach-engine/actions/workflows/validate.yml/badge.svg)](https://github.com/Redsf/cold-email-outreach-engine/actions/workflows/validate.yml)
 
 > Standalone reference build, pulled out of my [81-workflow n8n portfolio](https://github.com/Redsf/n8n-workflows). Credential-free — no secrets, API keys, or client data included.
->
-> Full write-up (strategy, architecture, results) in the case study: [Redsf/cold-email-engine-saas →](https://github.com/Redsf/Redsf/blob/main/case-studies/cold-email-engine-saas.md)
 
 A full cold-outreach sequencer that reads leads from Google Sheets, writes a personalized first-touch email with an LLM, sends it via Gmail, waits, checks the same thread for a reply, and — if there's no reply — generates and sends a follow-up email automatically. Every step updates lead status back in the source spreadsheet.
 
 Built for a small sales or agency team running one-person cold email campaigns who want personalized, on-brand outreach without manually tracking replies in a CRM.
 
 ![The workflow in n8n: leads read from Google Sheets one at a time, an AI-personalized first email sent with Gmail, a wait and reply check, then either a 'replied' status update or an AI-written follow-up email, plus an error trigger that posts a Slack alert](docs/images/canvas.png)
-
-## Production results
-
-From the production deployment of this architecture (B2B SaaS, outbound sales):
-
-| Metric | Result |
-|---|---|
-| Manual outreach effort | **−87%** |
-| Open rate / reply rate | **28% / 8%** |
-| Qualified meetings booked | **10–12 per month** |
-
-Full breakdown: [case study →](https://github.com/Redsf/Redsf/blob/main/case-studies/cold-email-engine-saas.md)
 
 ## Read this before you send anything
 

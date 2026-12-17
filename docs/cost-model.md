@@ -27,7 +27,7 @@ Assumptions, all stated so you can replace them:
 | Leads/month | 1,000 | Volume assumption |
 | Input per generation | ~350 tokens | Lead record plus prompt |
 | Output per generation | ~250 tokens | Structured JSON email |
-| Reply rate | 8% | Result from the production deployment |
+| Reply rate | 8% | Assumption |
 | Generations per lead | 1.92 | 1 + (1 − 0.08) |
 | n8n | Self-hosted | Marginal execution cost ≈ 0 |
 | Google Workspace | Existing seat | No marginal cost |
